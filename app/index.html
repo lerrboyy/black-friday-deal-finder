@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>VERDICT — Black Friday Real-Deal Finder 2026</title>
+<meta name="description" content="26 real Black Friday and Cyber Monday deals, each price-checked on 27 Nov 2026, with an honest verdict on whether it is really a deal.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <span class="topbar-left">BLACK FRIDAY 2026 &middot; FRI 27 NOV &mdash; CYBER MONDAY 30 NOV</span>
+    <span class="topbar-right">Cyber Monday ends in <strong id="countdown">--:--:--:--</strong></span>
+  </div>
+</header>
+
+<main>
+  <section class="hero" id="hero">
+    <p class="kicker">VERDICT &mdash; THE BLACK FRIDAY REAL-DEAL FINDER</p>
+    <h1>Is it really a deal?</h1>
+    <p class="lede">Every price below was read at the store or in a deals roundup and
+      checked on <strong>27 Nov 2026</strong>. No inflated &ldquo;was&rdquo; prices,
+      no made-up discounts &mdash; each deal carries its verdict, its saving,
+      and the source that showed the price.</p>
+    <div class="stats" id="stats">
+      <div class="stat"><span class="stat-num" id="stat-deals">26</span><span class="stat-label">deals checked</span></div>
+      <div class="stat"><span class="stat-num" id="stat-real">0</span><span class="stat-label">real deals</span></div>
+      <div class="stat"><span class="stat-num" id="stat-saved">$0</span><span class="stat-label">total savings on this page</span></div>
+      <div class="stat"><span class="stat-num">3</span><span class="stat-label">stores</span></div>
+    </div>
+  </section>
+
+  <section class="picks" id="picks" aria-label="Top picks">
+    <h2>Top picks &mdash; the strongest verdicts</h2>
+    <div class="pick-row" id="pick-row"></div>
+  </section>
+
+  <section class="controls" id="controls" aria-label="Search and filters">
+    <input id="search" type="search" placeholder="Search a product or brand&hellip; e.g. Dyson, AirPods, TV" aria-label="Search deals">
+    <div class="chips" id="chips" role="group" aria-label="Category"></div>
+    <div class="selects">
+      <label>Store
+        <select id="store-filter"></select>
+      </label>
+      <label>Min. discount
+        <select id="discount-filter">
+          <option value="0" selected>Any discount</option>
+          <option value="20">20% or more</option>
+          <option value="30">30% or more</option>
+          <option value="40">40% or more</option>
+          <option value="50">50% or more</option>
+        </select>
+      </label>
+      <label>Sort by
+        <select id="sort-filter">
+          <option value="pct">Biggest % off</option>
+          <option value="saved">Biggest $ saving</option>
+          <option value="price">Lowest price</option>
+          <option value="name">Name A&ndash;Z</option>
+        </select>
+      </label>
+      <label class="toggle"><input type="checkbox" id="real-only"> Real deals only</label>
+    </div>
+    <p class="count" id="count" aria-live="polite"></p>
+  </section>
+
+  <section id="view-list">
+    <div class="grid" id="grid"></div>
+    <div class="empty" id="empty" hidden>
+      <h2>No deals match that search.</h2>
+      <p>Try a different word, a lower discount, or another category.</p>
+      <button id="clear-filters" type="button">Clear all filters</button>
+    </div>
+  </section>
+
+  <section id="view-detail" hidden></section>
+
+  <section class="method">
+    <h2>How every price was checked</h2>
+    <p>On 27 Nov 2026 the maker of this page read each deal in a published
+      Black Friday 2026 roundup or a retailer's own announcement — sources
+      named on every card, from 9to5Toys and Tom's Guide to the stores'
+      Black Friday announcements — and kept only deals where both a sale
+      price and a usual price were shown. The verdict comes from the discount
+      alone: 40% or more is a REAL DEAL, 25&ndash;39% a SOLID SAVING, 15&ndash;24%
+      WORTH A LOOK, under 15% a ROUTINE SALE. Prices move hourly on Black
+      Friday week and stock runs out, so confirm the live price at the store
+      before you pay. Store links go to that store's listing for the exact
+      product. This page makes no network request of its own: all 26 deals
+      live in its own files.</p>
+    <p class="method-note" id="checked-note"></p>
+  </section>
+</main>
+
+<footer>
+  <p>VERDICT &mdash; Black Friday Real-Deal Finder &middot; Prices checked 27 Nov 2026 &middot;
+    Built for shoppers, not for stores.</p>
+</footer>
+
+<script type="module" src="app.js"></script>
+</body>
+</html>
